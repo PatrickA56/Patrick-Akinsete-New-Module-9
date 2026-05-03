@@ -15,8 +15,8 @@ Updated one product's price and confirmed the change
 Deleted one product and confirmed the deletion
 Registered both models in the admin panel
 Setup Instructions
-Clone the repository: git clone https://github.com/iyiade08/allo-iyiade-backend-dune-cohort.git
-Navigate into the project folder: cd allo-iyiade-backend-dune-cohort
+Clone the repository: git clonehttps://github.com/PatrickA56/Patrick_Akinsete_Backend_Dune_Cohort.git
+Navigate into the project folder: cd New-Module-8
 Create a virtual environment: python -m venv venv
 Activate it: venv\Scripts\activate
 Install dependencies: pip install django
