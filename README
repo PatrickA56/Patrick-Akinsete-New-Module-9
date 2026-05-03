@@ -1,0 +1,26 @@
+# ToriloShop - Django Project
+
+# Backend Dune Cohort | Instructor: Mr. Ayo Oyewo
+
+## Django Modules Progress
+
+This repository contains all Django assignment solutions for the Dune Cohort.
+
+---
+
+## Module 8: Django Models, ORM, SQL & Migrations
+
+- **Project:** ToriloShop (Extended with Category and Product models)
+- **Key Features:** Django Models, ForeignKey relationship, ORM queries,
+  Migrations, Django Admin
+- **Submission Folder:** module-8/
+
+### How to Run Module 8
+
+cd module-8/toriloshop
+../../venv/Scripts/activate # Windows
+../../venv/bin/activate # Mac/Linux
+python manage.py runserver
+
+---
+
